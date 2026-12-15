@@ -1,0 +1,735 @@
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f7f7ff;
+    color: #202044;
+}
+
+:root {
+    --purple: #7657ff;
+    --pink: #ff5ca8;
+    --blue: #4263eb;
+    --cyan: #42d6e8;
+}
+
+
+/* NAVIGATION */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 8%;
+
+    background: white;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--purple);
+}
+
+.logo span {
+    color: var(--pink);
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #202044;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--purple);
+}
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 600px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 70px 10%;
+
+    background:
+        linear-gradient(
+            120deg,
+            #e9e5ff,
+            #fce5f1,
+            #dcfaff
+        );
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content h4 {
+    color: var(--purple);
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 span {
+    background: linear-gradient(
+        90deg,
+        var(--purple),
+        var(--pink)
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero-content h2 {
+    color: var(--blue);
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    line-height: 1.8;
+    color: #62627c;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    background: linear-gradient(
+        90deg,
+        var(--purple),
+        var(--pink)
+    );
+
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #7657ff55;
+}
+
+.main-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* HERO IMAGE */
+
+.hero-image {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 350px;
+    height: 350px;
+}
+
+.circle {
+    width: 260px;
+    height: 260px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        var(--purple),
+        var(--pink),
+        var(--cyan)
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 15px 40px #7657ff55;
+}
+
+.code-icon {
+    font-size: 80px;
+    font-weight: 800;
+    color: white;
+}
+
+.floating-card {
+    position: absolute;
+
+    bottom: 25px;
+    right: -10px;
+
+    background: white;
+
+    padding: 15px 20px;
+
+    border-radius: 12px;
+
+    color: var(--purple);
+
+    font-weight: 700;
+
+    box-shadow: 0 8px 25px #00000020;
+}
+
+
+/* COMMON SECTIONS */
+
+.section {
+    padding: 80px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 20px;
+
+    background: linear-gradient(
+        90deg,
+        var(--purple),
+        var(--pink)
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.section-description {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 40px;
+
+    color: #70708a;
+    line-height: 1.8;
+}
+
+
+/* ABOUT CARDS */
+
+.about {
+    background: white;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #f7f5ff;
+
+    padding: 35px 25px;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 20px #00000008;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px #7657ff25;
+}
+
+.card-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: var(--purple);
+}
+
+.card p {
+    color: #73738a;
+    line-height: 1.7;
+}
+
+
+/* QUIZ SECTION */
+
+.quiz-section {
+    background: linear-gradient(
+        135deg,
+        #eeebff,
+        #ffe8f2
+    );
+}
+
+.quiz-container {
+    max-width: 650px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 35px #7657ff20;
+}
+
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    margin-bottom: 20px;
+}
+
+.quiz-header h2 {
+    color: var(--purple);
+}
+
+#question-number {
+    color: var(--pink);
+    font-weight: 600;
+}
+
+.progress-bar {
+    height: 10px;
+    background: #eeeeF7;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+#progress {
+    width: 0%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        var(--purple),
+        var(--pink)
+    );
+
+    transition: width 0.4s;
+}
+
+#question {
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+#options {
+    display: grid;
+    gap: 12px;
+}
+
+.option-btn {
+    padding: 15px;
+
+    border: 2px solid #e7e5f5;
+
+    background: white;
+
+    border-radius: 10px;
+
+    text-align: left;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.option-btn:hover:not(:disabled) {
+    border-color: var(--purple);
+    background: #f4f0ff;
+}
+
+.option-btn.correct {
+    background: #d9ffed;
+    border-color: #18ad77;
+}
+
+.option-btn.wrong {
+    background: #ffe1e8;
+    border-color: #ef5576;
+}
+
+.option-btn:disabled {
+    cursor: default;
+}
+
+#feedback {
+    margin: 20px 0;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+#result {
+    text-align: center;
+    padding: 20px;
+}
+
+#result h2 {
+    color: var(--purple);
+    margin-bottom: 15px;
+}
+
+#score {
+    font-size: 30px;
+    color: var(--pink);
+    margin: 20px;
+}
+
+
+/* WEATHER SECTION */
+
+.weather-section {
+    background: white;
+}
+
+.weather-container {
+    max-width: 550px;
+
+    margin: auto;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #7657ff,
+        #a44dff,
+        #ff6fae
+    );
+
+    color: white;
+
+    box-shadow: 0 15px 35px #7657ff40;
+}
+
+.weather-container > h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.weather-container > p {
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+
+    border: none;
+    outline: none;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+}
+
+.search-box button {
+    padding: 14px 20px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: var(--cyan);
+
+    color: #202044;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: white;
+}
+
+#weather-message {
+    margin: 20px 0;
+    font-weight: 500;
+}
+
+#weather-icon {
+    font-size: 65px;
+    margin: 15px;
+}
+
+#temperature {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+#condition {
+    margin-bottom: 25px;
+}
+
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.weather-info {
+    background: #ffffff25;
+
+    padding: 15px 8px;
+
+    border-radius: 12px;
+}
+
+.weather-info span {
+    font-size: 25px;
+}
+
+.weather-info p {
+    font-size: 12px;
+    margin: 8px 0;
+}
+
+.weather-info h3 {
+    font-size: 15px;
+}
+
+
+/* CONTACT SECTION */
+
+.contact {
+    text-align: center;
+
+    background: linear-gradient(
+        120deg,
+        #24234f,
+        #503e91
+    );
+
+    color: white;
+}
+
+.contact .section-title {
+    color: white;
+    background: none;
+}
+
+.contact p {
+    margin-bottom: 25px;
+}
+
+.contact h3 {
+    margin-top: 30px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.social-links a {
+    text-decoration: none;
+
+    padding: 13px 25px;
+
+    border: 2px solid white;
+
+    border-radius: 10px;
+
+    color: white;
+
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: var(--pink);
+    border-color: var(--pink);
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #171735;
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+
+    line-height: 2;
+}
+
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .hero {
+        padding: 60px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 15px 6%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+
+        position: absolute;
+
+        top: 70px;
+        left: 0;
+
+        width: 100%;
+
+        background: white;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        padding: 25px;
+
+        box-shadow: 0 5px 15px #00000015;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-image {
+        transform: scale(0.85);
+        margin-top: 25px;
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .quiz-container {
+        padding: 22px;
+    }
+
+    .quiz-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .weather-details {
+        grid-template-columns: 1fr;
+    }
+
+}
